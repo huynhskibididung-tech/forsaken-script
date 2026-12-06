@@ -856,7 +856,7 @@ Tabs.Main1:AddButton({
             Tabs.Main1:AddButton({
                        Title="script nerg forsaken ",
                            Callback=function()
-              loadstring(game:HttpGet("https://raw.githubusercontent.com/NergSaken/ForsakenPlus/refs/heads/main/Pub"))()
+              loadstring(game:HttpGet("https://raw.githubusercontent.com/NergSaken/NergSaken/refs/heads/main/NergPlus."))()
     end
 })
             Tabs.Main1:AddButton({
@@ -1032,4 +1032,27 @@ Tabs.Main1:AddButton({
         setclipboard("TURNhub")
     end
 })
-
+ Tabs.Main1:AddButton({
+       Title="Script turnhub",
+        Callback=function()
+       loadstring(game:HttpGet("https://flowauth.net/v1/loaders/1d408598db7b941954463ec22fa392c1.lua"))("e20GILZdd23HEx57PMZfCDntzBDn")
+    end
+})
+Tabs.Main1:AddButton({
+       Title="Script nighthub new",
+        Callback=function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/nn9287896-cell/Nightsakenhub/refs/heads/main/Shitscript"))()
+    end
+})
+Tabs.Main1:AddButton({
+       Title="Script skidisaken2.0",
+        Callback=function()
+    loadstring(game:HttpGet("https://gist.githubusercontent.com/nguyennguyenthanhhack-sys/0a043c07741cbf054fd5f56523dab197/raw/0bd469a4221f2b8b7d5c93b0e757e76c03d49507/hi"))()
+    end
+})
+Tabs.Main1:AddButton({
+       Title="Script skidisaken2.1",
+        Callback=function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/nguyennguyenthanhhack-sys/stunning-meme/refs/heads/main/skidsaken_v2.1.txt"))()
+    end
+})
