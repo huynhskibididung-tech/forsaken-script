@@ -98,8 +98,8 @@ repeat task.wait() until game:IsLoaded()
 local Fluent = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
 
 local Window = Fluent:CreateWindow({
-    Title="fosakentonghopquocdunghubv6",
-    SubTitle="Tổng  Script fosaken v6",
+    Title="fosakentonghopquocdunghub",
+    SubTitle="toong hopscript",
     TabWidth=157,
     Size=UDim2.fromOffset(450,300),
     Acrylic=true,
@@ -111,6 +111,7 @@ local Window = Fluent:CreateWindow({
 local Tabs = {
     Main0=Window:AddTab({Title="Thông Tin"}),
     Main1=Window:AddTab({Title="fosaken"}),
+    Main2=Window:AddTab({Title="🔞 18+"}),
 }
 
 -- Tab 0: Thông Tin
@@ -878,7 +879,7 @@ Tabs.Main1:AddButton({
         loadstring(game:HttpGet("https://api.obscuravm.com/scripts/6869514759164194041"))() 
     end
 })
-Tabs.Main1:AddButton({
+Tabs.Main2:AddButton({
     Title="Script +18",
     Callback=function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/huynhskibididung-tech/forsaken-script/refs/heads/main/sex%20script.txt"))()
@@ -1054,5 +1055,62 @@ Tabs.Main1:AddButton({
        Title="Script skidisaken2.1",
         Callback=function()
       loadstring(game:HttpGet("https://raw.githubusercontent.com/nguyennguyenthanhhack-sys/stunning-meme/refs/heads/main/skidsaken_v2.1.txt"))()
+    end
+})
+Tabs.Main1:AddButton({
+       Title="Script skidisaken2.1",
+        Callback=function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/nguyennguyenthanhhack-sys/stunning-meme/refs/heads/main/skidsaken_v2.1.txt"))()
+    end
+})
+Tabs.Main1:AddButton({
+       Title="Script autoblock 1.4",
+        Callback=function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/randomforsakenscripter/script/refs/heads/main/Guest1337/AutoBlock/V1.4"))() 
+    end
+})
+Tabs.Main1:AddButton({
+       Title="Script autobasap v5",
+        Callback=function()
+     --CẢNH BÁOGG, CẦN KHÓA
+      -- getgenv().SCRIPT_KEY = ("DÁN KHÓA CỦA BẠN") 
+      loadstring(game:HttpGet(" https://raw.githubusercontent.com/randomforsakenscripter/script/refs/heads/main/TwoTime/autobackstab/V1.5"))()
+    end
+})
+Tabs.Main1:AddButton({
+       Title="ScriptGlovsakenV2↑",
+        Callback=function()
+     loadstring(game:HttpGet("https://obfuscatorhub.lol/api/eternal"))()
+    end
+})
+Tabs.Main1:AddButton({
+    Title="keyGlovsakenV2↑",
+    Description="quocdung",
+    Callback=function()
+        setclipboard("TURNNB666-B004-B8C7-6F48-6153")
+    end
+})
+Tabs.Main2:AddButton({
+       Title="Scriptkrulhub",
+        Callback=function()
+     loadstring(game:HttpGet("https://krulhub.dev/s/roclothes-krul"))()
+    end
+})
+Tabs.Main2:AddButton({
+       Title="Scriptkrulhub",
+        Callback=function()
+     loadstring(game:HttpGet("https://krulhub.dev/s/roclothes-krul"))()
+    end
+})
+Tabs.Main2:AddButton({
+       Title="Scriptnekov2",
+        Callback=function()
+     loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/NekoHubv2/refs/heads/main/nekohubv2.lua"))()
+    end
+})
+Tabs.Main2:AddButton({
+       Title="🔞 18+ ACTION SCRIPT",
+        Callback=function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/xxbro4034-ctrl/hiden/refs/heads/main/obfuscated.lua.txt"))()
     end
 })
